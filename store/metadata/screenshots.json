@@ -1,0 +1,99 @@
+{
+  "home": {
+    "title": "Welcome to SoulSeer",
+    "description": "Connect with gifted psychics for spiritual guidance",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "heading",
+        "text": "SoulSeer",
+        "style": "text-6xl text-pink-500 font-alex-brush"
+      },
+      {
+        "type": "subheading",
+        "text": "A Community of Gifted Psychics",
+        "style": "text-2xl text-white/90"
+      }
+    ]
+  },
+  "readings": {
+    "title": "Get a Reading",
+    "description": "Choose from chat, voice, or video readings",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "reader-cards",
+        "count": 3,
+        "style": "grid grid-cols-1 md:grid-cols-3 gap-6"
+      }
+    ]
+  },
+  "live_streams": {
+    "title": "Live Spiritual Sessions",
+    "description": "Join live streams with our gifted readers",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "stream-grid",
+        "count": 4,
+        "style": "grid grid-cols-2 gap-4"
+      }
+    ]
+  },
+  "reader_profile": {
+    "title": "Expert Readers",
+    "description": "Detailed profiles and verified credentials",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "profile-card",
+        "style": "bg-black/60 backdrop-blur-sm rounded-lg p-6"
+      }
+    ]
+  },
+  "chat": {
+    "title": "Chat Readings",
+    "description": "Instant messaging with your chosen reader",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "chat-interface",
+        "style": "bg-black/60 backdrop-blur-sm rounded-lg"
+      }
+    ]
+  },
+  "video": {
+    "title": "Video Readings",
+    "description": "Face-to-face spiritual guidance",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "video-interface",
+        "style": "aspect-video bg-black/60 backdrop-blur-sm rounded-lg"
+      }
+    ]
+  },
+  "shop": {
+    "title": "Spiritual Shop",
+    "description": "Digital products and spiritual tools",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "product-grid",
+        "count": 6,
+        "style": "grid grid-cols-2 md:grid-cols-3 gap-6"
+      }
+    ]
+  },
+  "community": {
+    "title": "Join Our Community",
+    "description": "Connect with like-minded spiritual seekers",
+    "background": "https://media-hosting.imagekit.io//409c6ecbef1a48cd/SoulSeer%20background.jpeg",
+    "elements": [
+      {
+        "type": "community-feed",
+        "style": "space-y-4"
+      }
+    ]
+  }
+}

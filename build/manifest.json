@@ -1,0 +1,154 @@
+{
+  "id": "com.soulseer.app",
+  "name": "SoulSeer",
+  "short_name": "SoulSeer",
+  "description": "A Community of Gifted Psychics",
+  "dir": "ltr",
+  "lang": "en",
+  "orientation": "any",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay"],
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "start_url": "/",
+  "scope": "/",
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "auto"
+  },
+  "handle_links": "preferred",
+  "edge_side_panel": {
+    "preferred_width": 480
+  },
+  "file_handlers": [
+    {
+      "action": "/",
+      "accept": {
+        "application/json": [".json"]
+      }
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+soulseer",
+      "url": "/%s"
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "screenshots": [
+    {
+      "src": "/screenshots/home.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "platform": "narrow",
+      "label": "Home Screen"
+    },
+    {
+      "src": "/screenshots/readings.png", 
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "platform": "narrow",
+      "label": "Readings Screen"
+    }
+  ],
+  "categories": ["lifestyle", "social", "utilities"],
+  "icons": [
+    {
+      "src": "pwa-64x64.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "maskable-64x64.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start Reading",
+      "url": "/readings",
+      "description": "Begin a new psychic reading session",
+      "icons": [
+        {
+          "src": "shortcuts/readings.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Live Streams",
+      "url": "/live-streams",
+      "description": "Watch live psychic streams",
+      "icons": [
+        {
+          "src": "shortcuts/streams.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "name": "Daily Horoscope",
+      "tag": "horoscope",
+      "description": "View your daily horoscope",
+      "screenshots": [
+        {
+          "src": "widgets/horoscope.png",
+          "sizes": "400x300",
+          "type": "image/png",
+          "label": "Daily Horoscope Widget"
+        }
+      ]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.soulseer.app",
+      "id": "com.soulseer.app"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/soulseer/id123456789"
+    }
+  ]
+}

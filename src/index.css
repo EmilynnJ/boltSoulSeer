@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  html {
+    min-height: 100%;
+    background: black;
+  }
+  
+  body {
+    min-height: 100vh;
+    color: white;
+    background: transparent;
+  }
+
+  #root {
+    min-height: 100vh;
+    background: 
+      /* Twinkling stars */
+      radial-gradient(1px 1px at 5% 5%, rgba(255, 255, 255, 0.9), transparent),
+      radial-gradient(2px 2px at 15% 15%, rgba(255, 255, 255, 0.8), transparent),
+      radial-gradient(1px 1px at 25% 25%, rgba(255, 255, 255, 0.7), transparent),
+      radial-gradient(2px 2px at 35% 35%, rgba(255, 255, 255, 0.9), transparent),
+      radial-gradient(1px 1px at 45% 45%, rgba(255, 255, 255, 0.8), transparent),
+      radial-gradient(2px 2px at 55% 55%, rgba(255, 255, 255, 0.7), transparent),
+      radial-gradient(1px 1px at 65% 65%, rgba(255, 255, 255, 0.9), transparent),
+      radial-gradient(2px 2px at 75% 75%, rgba(255, 255, 255, 0.8), transparent),
+      radial-gradient(1px 1px at 85% 85%, rgba(255, 255, 255, 0.7), transparent),
+      radial-gradient(2px 2px at 95% 95%, rgba(255, 255, 255, 0.9), transparent),
+      
+      /* Pink nebula swirls */
+      radial-gradient(circle at 20% 20%, rgba(255, 105, 180, 0.2), transparent 40%),
+      radial-gradient(circle at 80% 80%, rgba(255, 20, 147, 0.2), transparent 40%),
+      radial-gradient(circle at 50% 50%, rgba(255, 192, 203, 0.1), transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(255, 105, 180, 0.15), transparent 35%),
+      radial-gradient(circle at 20% 80%, rgba(255, 20, 147, 0.15), transparent 35%),
+      
+      /* Ethereal swirls */
+      conic-gradient(from 0deg at 50% 50%, 
+        rgba(255, 105, 180, 0.1) 0%, 
+        rgba(255, 20, 147, 0.1) 25%, 
+        rgba(255, 192, 203, 0.1) 50%, 
+        rgba(255, 105, 180, 0.1) 75%, 
+        rgba(255, 20, 147, 0.1) 100%
+      ),
+      
+      /* Base gradient */
+      linear-gradient(135deg,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(25, 0, 25, 1) 25%,
+        rgba(50, 0, 50, 1) 50%,
+        rgba(25, 0, 25, 1) 75%,
+        rgba(0, 0, 0, 1) 100%
+      );
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Alex Brush', cursive;
+    @apply text-pink-500 font-bold;
+    text-shadow: 
+      0 0 15px rgba(255, 255, 255, 0.8),
+      0 0 30px rgba(255, 255, 255, 0.6),
+      0 0 45px rgba(255, 255, 255, 0.4),
+      0 0 60px rgba(255, 105, 180, 0.3);
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  }
+
+  p, span, div {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-pink-600 text-white px-4 md:px-6 py-2 md:py-2.5 rounded-lg hover:bg-pink-700 transition-colors text-sm md:text-base;
+    box-shadow: 
+      0 0 20px rgba(255, 105, 180, 0.3),
+      inset 0 0 10px rgba(255, 255, 255, 0.2);
+  }
+
+  .nav-link {
+    @apply text-white/80 hover:text-pink-400 transition-colors text-sm md:text-base;
+  }
+
+  .nav-bg {
+    @apply border-b border-white/10 bg-black/40 backdrop-blur-md;
+    box-shadow: 
+      0 4px 30px rgba(0, 0, 0, 0.3),
+      inset 0 0 20px rgba(255, 105, 180, 0.1);
+  }
+
+  .card {
+    @apply bg-black/60 backdrop-blur-sm rounded-lg transition-all duration-300 text-center;
+    box-shadow: 
+      0 0 30px rgba(255, 105, 180, 0.1),
+      inset 0 0 20px rgba(255, 105, 180, 0.05);
+  }
+
+  .card:hover {
+    box-shadow: 
+      0 0 40px rgba(255, 105, 180, 0.2),
+      inset 0 0 30px rgba(255, 105, 180, 0.1);
+    transform: translateY(-2px);
+  }
+
+  .logo-container {
+    @apply relative overflow-hidden rounded-lg p-2;
+  }
+
+  .logo-container::after {
+    content: '';
+    @apply absolute inset-0 bg-gradient-radial from-pink-500/10 to-transparent opacity-0 transition-opacity duration-300;
+  }
+
+  .logo-container:hover::after {
+    @apply opacity-100;
+  }
+
+  .drop-shadow-glow {
+    filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.3));
+  }
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .btn-primary {
+    @apply w-full justify-center text-center py-2.5;
+  }
+  
+  .nav-link {
+    @apply w-full py-2.5;
+  }
+
+  .card {
+    @apply p-4;
+  }
+
+  h1 {
+    @apply text-4xl;
+  }
+
+  h2 {
+    @apply text-3xl;
+  }
+
+  h3 {
+    @apply text-xl;
+  }
+
+  .container {
+    @apply px-4;
+  }
+}
